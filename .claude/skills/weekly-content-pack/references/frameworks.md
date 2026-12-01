@@ -1,20 +1,73 @@
 # Frameworks
 
-## Single tweets, not threads
+## Why he posts — read this before anything else
 
-**Default to one tweet. Two at the very most.** This is a small account with no
-premium, so:
+**The job of this account is to make a business think: we should hire him.**
 
-- **280 characters, hard limit.** Verify it, don't estimate:
-  `node scripts/check-length.js <pack.md>`. A link counts as 23 characters
-  however long it is.
-- Nobody opens a thread from an account they don't follow. The whole idea has to
-  land in the one tweet they actually see.
-- No "🧵". No "1/". No "a thread:". If it needs a thread, it needs cutting.
-- Every post stands completely alone. Never reference an earlier post.
+The argument, in his words: you can prompt your way to an app, but you'll do
+better hiring me. Not anti-AI — he builds with AI agents every day and defends
+them publicly. The claim is narrower and harder to argue with:
 
-Threads come back when the account is bigger, or for a genuinely sequential
-story. Not before, and not by default.
+> AI has closed the gap on *writing code*. It has widened the gap on everything
+> else — knowing what to build, where the logic belongs, what breaks in
+> production, and which vendor is lying to you.
+
+**Target reader:** businesses, studios and companies who might hire him.
+**Second audience:** regular people, for whom he makes this stuff plain.
+
+Every theme post should leave a business owner with one of these thoughts:
+
+- "I wouldn't have known to do that." → a decision with a real reason
+- "That would have cost us weeks." → a failure he found and proved
+- "Our dev never tells us this." → operational reality, said plainly
+
+### What actually proves he's worth hiring
+
+Rank evidence in this order. The top of this list is the whole account.
+
+1. **A decision with a reason.** Not "I used Postgres" — "the discount floor
+   never goes in the prompt, here's why." A model will happily write the
+   insecure version. Knowing it must not exist is the job.
+2. **A failure he found and proved.** Chasing a bug to a dated, verifiable
+   conclusion, especially when the fault is someone else's. This is the single
+   most persuasive thing on the account: it shows a client what he does when
+   something doesn't work, which is what they're actually buying.
+3. **Operational reality.** Free tiers that pause, cold starts, seeding, quotas.
+   The things that make a demo fail in front of a customer.
+4. **Plain explanation.** One term, explained through something he built. This
+   is what serves the second audience, and it makes the first trust him.
+
+### What does NOT prove it
+
+- Tool round-ups and "10 AI tools you need". Anyone can write those.
+- Generic AI commentary with no build behind it.
+- Tutorials. He is not teaching people to replace him.
+- Anything implying AI is useless. He doesn't believe it and his timeline
+  contradicts it.
+
+### The line to keep hitting
+
+The model can write the code. It can't tell you the payment provider's sandbox
+is broken, that the price floor must never reach the prompt, or that your free
+database pauses after a week. **That gap is the product he's selling.**
+
+## Length — he has X Premium
+
+The 280 limit is gone. That does **not** mean write long.
+
+- **Aim for 400–900 characters** for a theme post. Long enough to make a real
+  point, short enough that someone reads it.
+- **The first ~280 characters are still everything.** X collapses longer posts
+  behind "Show more", so the visible part has to earn the click on its own.
+  Put the hook and the sharpest line above that fold. Never let it open on
+  setup.
+- Quick-value and "just the thing" posts stay short. 100–300 characters. Length
+  is for the theme post, not for everything.
+- Still one post, not a thread. Still no "🧵", no "1/".
+- Every post stands alone. Never reference an earlier post.
+
+Run `node scripts/check-length.js <pack.md>` anyway — it reports the length of
+every tweet and flags the first-280 fold, so you can see what's above it.
 
 ## Volume: 3 posts a day
 
