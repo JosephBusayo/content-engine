@@ -43,9 +43,8 @@ dated evidence page. That is the difference he is selling.
 
 ## Permissions needed before posting
 
-- **[NEEDS JOSEPH] Is Sagora a client project, and may it be named?** Until he
-  says yes, write the story without naming it.
-- **[NEEDS JOSEPH] May Monime be named?** The finding is true, documented and
-  his own experience, but it is a public claim about a company's product. His
-  call, not mine.
+- **Sagora MAY be named.** Confirmed 1 Dec 2026.
+- **Monime may NOT be named.** Confirmed 1 Dec 2026. Write "our payment
+  provider" or "the provider". This holds until he says otherwise — do not
+  name them even though the finding is documented and true.
 - **[UNCONFIRMED]** Whether Monime has since responded or fixed it.

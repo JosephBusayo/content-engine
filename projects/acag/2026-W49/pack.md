@@ -8,10 +8,10 @@ Single posts, not threads. Premium length, but the **first ~280 characters are
 above the "Show more" fold** — that part has to work alone.
 
 **Rules:** no hashtags. Links in a reply. No results claimed, because there are
-none. Projects: Acag (hair stylist booking AI) and an unnamed payments platform.
+none. Projects: Acag (hair stylist booking AI) and Sagora (farmer payments).
 
-> ⚠️ Two posts below need your go-ahead before they go out. See **PERMISSIONS**
-> at the bottom.
+> **Naming:** Sagora may be named. The payment provider may **not** — write
+> "our payment provider" / "the provider". Confirmed 1 Dec.
 
 ---
 
@@ -258,13 +258,13 @@ If your app dies when one API says no, it isn't finished.
 These make the argument most directly. The first one is the strongest thing you
 have — it's a client watching you handle something going wrong.
 
-### ⚠️ Needs permission — see PERMISSIONS
+### Cleared to post · Sagora named, provider not
 ```text
-I spent a day proving a payment provider's test mode doesn't work.
+Sagora lets farmers pay online and pays providers out.
 
-Not guessing. Proving.
+Last week I spent a day proving our payment provider's test mode doesn't work. Not guessing. Proving.
 
-Created a fresh test token with every service and every role they offer. Commented out the live one. Pointed a diagnostic at three endpoints.
+Fresh test token with every service and every role they offer. Live token commented out. A diagnostic pointed at three endpoints.
 
 All three refused. 403, "Test mode is not supported for this endpoint."
 
@@ -275,15 +275,15 @@ Their own docs describe a test token as "only processes simulated transactions."
 An AI agent will write you that integration in a minute. It will not tell you the sandbox you're building against is a dead end.
 ```
 
-### ⚠️ Needs permission
+### Cleared to post
 ```text
-The most useful thing I did for a client this month was prove a problem wasn't theirs.
+The most useful thing I did on Sagora this month was prove a problem wasn't ours.
 
-Payments weren't working in test mode. Could have been our integration, our token, our scopes.
+Payments weren't going through in test mode. Could have been our integration, our token, our scopes. Three plausible suspects, all of them us.
 
-Ruled out all three, with dates and screenshots, and handed over a page showing exactly which calls were refused and what the provider said.
+Ruled out all three, with dates and screenshots, and produced a page showing exactly which calls were refused and what the provider said back.
 
-Nobody writes "spent a day proving it's not our fault" on an invoice. It's often the most valuable day of the month.
+Nobody puts "spent a day proving it isn't our fault" on an invoice. It's often the most valuable day of the month.
 ```
 
 ### No permission needed
